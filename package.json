@@ -1,0 +1,14 @@
+{
+  "name": "open-tracker",
+  "version": "1.0.0",
+  "description": "A simple email open tracking server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.107.0",
+    "dotenv": "^17.4.2",
+    "express": "^4.19.2"
+  }
+}
